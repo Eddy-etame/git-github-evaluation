@@ -2,10 +2,260 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Évaluation Git</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Évaluation Git & GitHub</title>
+  <!-- page que vous pouvez utiliser pour faire l'évaluation au etudiant futur-->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Bonjour Git et GitHub</h1>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="brand">
+        <span class="logo">GG</span>
+        <div>
+          <p class="eyebrow">Évaluation</p>
+          <h1>Git & GitHub — Niveau débutant</h1>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#objectifs">Objectifs</a>
+        <a href="#programme">Programme</a>
+        <a href="#ressources">Ressources</a>
+        <a href="#rendu">Rendu</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false">
+        Thème sombre
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag">Session pratique · 2h00</p>
+          <h2>Construisez un workflow propre avec Git en local et sur GitHub.</h2>
+          <p class="lead">
+            L'objectif est de maîtriser les commandes essentielles, la gestion des commits
+            et la synchronisation avec un dépôt distant public.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#programme">Voir le programme</a>
+            <a class="btn ghost" href="#rendu">Voir le rendu attendu</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <span class="meta-label">Dépôt</span>
+              <span class="meta-value">git-github-evaluation</span>
+            </div>
+            <div>
+              <span class="meta-label">Livrables</span>
+              <span class="meta-value">README · HTML · CSS</span>
+            </div>
+            <div>
+              <span class="meta-label">Barème</span>
+              <span class="meta-value">/20 + bonus</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Checklist rapide</h3>
+          <ul class="checklist">
+            <li>Initialiser le dépôt local</li>
+            <li>Créer le README et premier commit</li>
+            <li>Ajouter HTML/CSS et commit dédié</li>
+            <li>Créer dépôt GitHub public</li>
+            <li>Configurer le remote et push</li>
+          </ul>
+          <p class="note">Bonus : expliquer Git et GitHub dans le README.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="objectifs" class="section">
+      <div class="container">
+        <h2>Objectifs pédagogiques</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Versionner proprement</h3>
+            <p>Créer des commits clairs et suivre l'évolution du projet sans ambiguïté.</p>
+          </article>
+          <article class="card">
+            <h3>Travailler en local</h3>
+            <p>Connaître les commandes essentielles : init, status, add, commit, log.</p>
+          </article>
+          <article class="card">
+            <h3>Publier sur GitHub</h3>
+            <p>Créer un dépôt distant public et synchroniser la branche principale.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="programme" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Programme</h2>
+          <p>Suivez les étapes dans l'ordre pour valider chaque partie du barème.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="badge">1</span>
+            <div>
+              <h3>Création du projet</h3>
+              <p>Créer le dossier, initialiser Git et vérifier la présence de <code>.git</code>.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="badge">2</span>
+            <div>
+              <h3>README + premier commit</h3>
+              <p>Ajouter le README, suivre l'état et créer un commit explicite.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="badge">3</span>
+            <div>
+              <h3>HTML & CSS</h3>
+              <p>Créer <code>index.html</code> et <code>style.css</code> et faire un commit dédié.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="badge">4</span>
+            <div>
+              <h3>Création du dépôt GitHub</h3>
+              <p>Dépôt public sans README, .gitignore ou licence.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="badge">5</span>
+            <div>
+              <h3>Push & vérifications</h3>
+              <p>Configurer le remote et pousser la branche principale.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ressources" class="section">
+      <div class="container resources-grid">
+        <div>
+          <h2>Commandes clés</h2>
+          <div class="code-card">
+            <pre><code>git init
+git status
+git add .
+git commit -m "message"
+git remote add origin URL
+git push -u origin main</code></pre>
+          </div>
+        </div>
+        <div>
+          <h2>Critères d'évaluation</h2>
+          <table class="score-table">
+            <thead>
+              <tr>
+                <th>Critère</th>
+                <th>Points</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Initialisation Git</td>
+                <td>2</td>
+              </tr>
+              <tr>
+                <td>Commandes Git</td>
+                <td>6</td>
+              </tr>
+              <tr>
+                <td>Qualité des commits</td>
+                <td>4</td>
+              </tr>
+              <tr>
+                <td>Création dépôt GitHub</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>Liaison local / distant</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>Envoi sur GitHub</td>
+                <td>4</td>
+              </tr>
+              <tr class="total">
+                <td>Total</td>
+                <td>20</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="rendu" class="section alt">
+      <div class="container">
+        <h2>Rendu attendu</h2>
+        <div class="rendu-grid">
+          <div class="rendu-card">
+            <h3>Contenu du dépôt</h3>
+            <ul>
+              <li>README.md</li>
+              <li>index.html</li>
+              <li>style.css</li>
+            </ul>
+          </div>
+          <div class="rendu-card">
+            <h3>Règles de livraison</h3>
+            <ul>
+              <li>Dépôt GitHub public</li>
+              <li>Commits visibles et explicites</li>
+              <li>Branche principale synchronisée</li>
+            </ul>
+          </div>
+          <div class="rendu-card">
+            <h3>Bonus</h3>
+            <p>Ajoutez une courte explication de Git et GitHub dans le README.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <h3>Bon courage 🚀</h3>
+        <p>Réussir cette évaluation, c'est poser une base solide pour vos futurs projets.</p>
+      </div>
+      <div>
+        <p class="footer-label">Contact</p>
+        <p>eddy.eetame@gmail.com</p>
+        <p>GitHub: @Eddy-etame</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const toggleButton = document.querySelector(".theme-toggle");
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const savedTheme = localStorage.getItem("theme");
+
+    function applyTheme(theme) {
+      document.body.classList.toggle("theme-dark", theme === "dark");
+      toggleButton.setAttribute("aria-pressed", theme === "dark");
+      toggleButton.textContent = theme === "dark" ? "Thème clair" : "Thème sombre";
+    }
+
+    const initialTheme = savedTheme || (prefersDark ? "dark" : "light");
+    applyTheme(initialTheme);
+
+    toggleButton.addEventListener("click", () => {
+      const nextTheme = document.body.classList.contains("theme-dark") ? "light" : "dark";
+      localStorage.setItem("theme", nextTheme);
+      applyTheme(nextTheme);
+    });
+  </script>
 </body>
 </html>
